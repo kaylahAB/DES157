@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Helps creators build professional design and pitch documents with an interactive form and step-by-step guide featuring real-world examples."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Blueprint: Design and Pitch Document Builder</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <!-- header -->
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Blueprint home"><span class="mark">B</span>BLUEPRINT</a>
+      <nav aria-label="Primary navigation">
+        <button data-scroll="builder" class="active">Builder</button>
+        <button data-scroll="guide">Build guide</button>
+      </nav>
+      <button class="header-cta" data-scroll="builder">Start a document →</button>
+    </header>
+
+    <main>
+      <!-- hero -->
+      <section class="hero">
+        <p class="eyebrow"><span>[ BLUEPRINT / FIELD SYSTEM 01 ]</span><span>IDEA → DOCUMENT → DECISION</span></p>
+        <div class="hero-grid">
+          <div>
+            <p class="label">ISSUE 01 / DOCUMENT DESIGN SYSTEM / 2026</p>
+            <h1>Make<br />ideas<br /><em>visible.</em></h1>
+          </div>
+          <div class="specimen" aria-hidden="true">
+            <span class="coord top">USER_ID / 607</span>
+            <span class="coord mid">( 14.2, −3.7 )</span>
+            <span class="coord bottom">X / 03.004</span>
+            <span class="specimen-title">ESCAPISM</span>
+          </div>
+          <div class="hero-aside">
+            <p>A guided workspace for turning a loose idea into something people can understand, support, and build.</p>
+            <ol class="panel">
+              <li><b>01</b> CHOOSE THE JOB</li>
+              <li><b>02</b> SHAPE THE MESSAGE</li>
+              <li><b>03</b> BUILD THE DRAFT</li>
+            </ol>
+            <button class="btn dark" data-scroll="builder">Start composing →</button>
+          </div>
+        </div>
+        <p class="hero-footer"><span>[ NOT A TEMPLATE / A DECISION-MAKING TOOL ]</span><span>SCROLL TO CALIBRATE ↓</span></p>
+      </section>
+
+      <!-- the composition method -->
+      <section class="method">
+        <div class="method-head">
+          <p class="label">THE COMPOSITION METHOD / 00</p>
+          <h2>Four moves from noise to signal.</h2>
+          <p>Every useful document does four things: uncovers the raw material, frames one clear idea, ranks what matters, and proves the path forward.</p>
+        </div>
+        <div class="folders">
+          <article class="folder f1" tabindex="0">
+            <span class="tab">FILE_00.1 / DISCOVER / RAW FIELD</span>
+            <div class="folder-body"><h3>Find the material.</h3><p>Questions / evidence / constraints</p></div>
+          </article>
+          <article class="folder f2" tabindex="0">
+            <span class="tab">FILE_00.2 / FRAME / FOCUS FIELD</span>
+            <div class="folder-body"><h3>Make the center visible.</h3><p>Promise / purpose / reader</p></div>
+          </article>
+          <article class="folder f3" tabindex="0">
+            <span class="tab">FILE_00.3 / RANK / DECISION FIELD</span>
+            <div class="folder-body"><h3>Create a hierarchy.</h3><p>Priority / trade-off / boundary</p></div>
+          </article>
+          <article class="folder f4" tabindex="0">
+            <span class="tab">FILE_00.4 / PROVE / LIVING SYSTEM</span>
+            <div class="folder-body"><h3>Show how it can live.</h3><p>Evidence / flow / next action</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- step 1: choose the job -->
+      <section class="builder" id="builder">
+        <p class="label">01 / DEFINE THE JOB</p>
+        <h2>Select an <em>output mode.</em></h2>
+        <p class="lede">Choose the primary job. You can still borrow useful pieces from the other formats.</p>
+
+        <div class="folders types" id="type-grid">
+          <button class="folder type" data-type="priorities"
+            data-title="Project Night Garden: Vision & Priorities" data-audience="Internal team" data-tone="Direct" data-visual="Text-first"
+            data-titles="Vision & Priorities|Creative North Star|What We Are Building"
+            data-opening="We are making a cooperative mystery about incomplete information. Every system should create a reason for players to compare what they know.">
+            <span class="tab">FILE_01 / PRIORITIES / RANK THE SIGNAL</span>
+            <div class="folder-body"><small>01</small><h3>Priorities</h3>
+              <p>Align a team around what matters most, and what you will not pursue.</p><b>BEST FOR: Internal teams</b></div>
+          </button>
+          <button class="folder type" data-type="pitch"
+            data-title="Project Night Garden: Pitch" data-audience="Publisher" data-tone="Persuasive" data-visual="Concept-led"
+            data-titles="Project Night Garden|The Garden Remembers|A Mystery Built on Memory"
+            data-opening="A cooperative mystery where every player remembers a different version of the crime, and no one has the complete truth.">
+            <span class="tab">FILE_02 / PITCH / BUILD BELIEF</span>
+            <div class="folder-body"><small>02</small><h3>Pitch</h3>
+              <p>Build confidence in an idea and persuade a reader to support it.</p><b>BEST FOR: Publishers &amp; investors</b></div>
+          </button>
+          <button class="folder type" data-type="specification"
+            data-title="Project Night Garden: Clue Board Specification" data-audience="Development partner" data-tone="Technical" data-visual="Diagram-heavy"
+            data-titles="Clue Board Feature Spec|Investigation System v1.2|Player Evidence Flow"
+            data-opening="The clue board lets players place, connect, and compare discovered evidence without leaving the investigation scene.">
+            <span class="tab">FILE_03 / SPECIFICATION / DEFINE THE SYSTEM</span>
+            <div class="folder-body"><small>03</small><h3>Specification</h3>
+              <p>Give builders enough practical detail to make, test, and revise.</p><b>BEST FOR: Designers &amp; developers</b></div>
+          </button>
+        </div>
+
+        <!-- step 2: set the direction -->
+        <div class="brief">
+          <div class="brief-intro">
+            <p class="label">02 / SET THE DIRECTION</p>
+            <h2>Build the <em>brief.</em></h2>
+            <p>Decide who must act, how the document should sound, and what the reader needs to see. These choices become the rules for your draft.</p>
+            <p class="tip"><b>READER RULE / 01</b><br />Choose one primary reader and one decision. If the document tries to serve everyone, its hierarchy will collapse.</p>
+          </div>
+
+          <form id="brief-form" class="brief-form">
+            <label class="wide">
+              <span class="field-label">PROJECT OR WORKING TITLE (OPTIONAL)
+                <button type="button" class="help" data-help="title">? NEED AN EXAMPLE</button></span>
+              <input id="project" placeholder="e.g. Project Night Garden" />
+            </label>
+
+            <fieldset class="wide" data-group="audience">
+              <legend class="field-label">PRIMARY AUDIENCE
+                <button type="button" class="help" data-help="audience">? NEED AN EXAMPLE</button></legend>
+              <div class="choices">
+                <button type="button">Internal team</button><button type="button">Publisher</button>
+                <button type="button">Investor</button><button type="button">Development partner</button>
+                <button type="button">General audience</button>
+              </div>
+            </fieldset>
+
+            <fieldset data-group="tone">
+              <legend class="field-label">TONE
+                <button type="button" class="help" data-help="tone">? NEED AN EXAMPLE</button></legend>
+              <div class="choices">
+                <button type="button">Direct</button><button type="button">Professional</button>
+                <button type="button">Persuasive</button><button type="button">Technical</button>
+                <button type="button">Conversational</button>
+              </div>
+            </fieldset>
+
+            <fieldset data-group="visual">
+              <legend class="field-label">VISUAL DIRECTION
+                <button type="button" class="help" data-help="visual">? NEED AN EXAMPLE</button></legend>
+              <div class="choices">
+                <button type="button">Minimal</button><button type="button">Concept-led</button>
+                <button type="button">Diagram-heavy</button><button type="button">Text-first</button>
+              </div>
+            </fieldset>
+
+            <button class="btn mint wide" type="submit">Build my guide →</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- result -->
+      <section class="result" id="your-guide" hidden>
+        <header class="result-head">
+          <div><p class="label">YOUR BLUEPRINT</p><h2 id="result-title"></h2></div>
+          <p class="tags" id="result-tags"></p>
+        </header>
+        <div class="result-body">
+          <aside>
+            <p class="label light">RECOMMENDED APPROACH</p>
+            <h3 id="result-headline"></h3>
+            <p id="result-intro"></p>
+            <p class="readout" id="result-readout"></p>
+          </aside>
+          <div>
+            <p class="label">A / STEP-BY-STEP BUILD</p>
+            <ol class="steps" id="result-steps"></ol>
+          </div>
+        </div>
+        <div class="tree-wrap">
+          <p class="label">B / FINALIZED DRAFT TREE</p>
+          <h3>Your complete document, section by section.</h3>
+          <p>Follow the list from top to bottom. Each item is a required section of your finished document.</p>
+          <ol class="tree" id="result-tree"></ol>
+        </div>
+        <div class="checks-wrap">
+          <div>
+            <p class="label light" id="checks-label"></p>
+            <h3>Inspect every claim before you share.</h3>
+            <p>Complete this list after the full draft, then ask someone close to the target audience to repeat the central idea back to you.</p>
+            <p class="dial"><strong id="check-count">0</strong> OF <span id="check-total">0</span> VERIFIED</p>
+          </div>
+          <ul class="check-list" id="result-checks"></ul>
+        </div>
+      </section>
+
+      <!-- step 3: build guide -->
+      <section class="guide" id="guide">
+        <div class="guide-title">
+          <p class="label light">03 / BUILD GUIDE</p>
+          <h2>From blank page<br />to useful document.</h2>
+          <p>Strong documents are living snapshots, not perfect blueprints. Build the shortest version that lets your reader make the next decision.</p>
+        </div>
+        <div class="guide-grid">
+          <div class="accordion" id="accordion">
+            <article class="open">
+              <button aria-expanded="true"><span>01</span><h3>Start with the reader</h3><i>−</i></button>
+              <p>Before writing, name what your reader knows, what they control, and the decision you need from them.</p>
+            </article>
+            <article>
+              <button aria-expanded="false"><span>02</span><h3>Create a clear hierarchy</h3><i>+</i></button>
+              <p>Put the promise, priority, or required action first. Details should support it, not compete with it.</p>
+            </article>
+            <article>
+              <button aria-expanded="false"><span>03</span><h3>Show, then explain</h3><i>+</i></button>
+              <p>Use concept art to create belief, diagrams to clarify systems, and captions to say why each visual matters.</p>
+            </article>
+            <article>
+              <button aria-expanded="false"><span>04</span><h3>Plan for revision</h3><i>+</i></button>
+              <p>Add an owner, date, version, open questions, and a changelog. Mark gaps honestly instead of hiding them.</p>
+            </article>
+          </div>
+          <aside class="example-card">
+            <p class="label">EXAMPLE / PITCH OPENING</p>
+            <h3>Begin with a promise, not a preamble.</h3>
+            <div class="paper">
+              <small>PROJECT NIGHT GARDEN</small>
+              <h4>The garden remembers<br />every visitor.</h4>
+              <p>A cooperative mystery where each player sees a different version of the same world, and no one has the complete truth.</p>
+              <small>4 PLAYERS / 20 MIN SESSIONS / PC + CONSOLE</small>
+            </div>
+            <p class="note">Promise + audience + difference, all before the reader turns the page.</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- step 4: final check -->
+      <section class="final-check">
+        <p class="label">04 / BEFORE YOU SHARE</p>
+        <h2>Run the final check.</h2>
+        <ul class="check-list light-list" id="final-checks">
+          <li>The purpose is obvious on the first page.</li>
+          <li>Every claim has evidence or a clear next step.</li>
+          <li>Every figure has a caption and source.</li>
+          <li>The document names its owner, date, and version.</li>
+          <li>Unknowns and unfinished sections are marked honestly.</li>
+        </ul>
+        <p class="progress"><span id="final-count">0 OF 5 COMPLETE</span><i><b id="final-bar"></b></i></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span class="mark">B</span>
+      <p>Make the purpose clear.<br />Make the next step possible.</p>
+      <button data-scroll="builder">START AGAIN →</button>
+    </footer>
+
+    <!-- help popup -->
+    <div class="modal" id="modal" hidden>
+      <section class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <header><span id="modal-eyebrow"></span><button id="modal-close" aria-label="Close help">CLOSE ×</button></header>
+        <div class="modal-content">
+          <p class="label" id="modal-kicker"></p>
+          <h2 id="modal-title"></h2>
+          <p id="modal-body"></p>
+          <p class="label">WRITING EXAMPLE</p>
+          <div id="modal-example"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- help text -->
+    <div hidden id="help-text">
+      <div data-topic="title" data-eyebrow="NAMING YOUR DOCUMENT" data-heading="Make the title useful before you make it clever."
+        data-body="A working title can simply combine the project, document job, feature, or version. It only needs to help readers identify what they are opening."></div>
+      <div data-topic="audience" data-eyebrow="CHOOSING A READER" data-heading="Who makes the next decision?"
+        data-body="Choose the person who must act after reading. Write for what they know and control, not for every person who may eventually see the file."></div>
+      <div data-topic="tone" data-eyebrow="SETTING THE TONE" data-heading="Match the voice to the document's job."
+        data-body="Team priorities should be decisive, pitches should create confidence, and specifications should remove ambiguity. Clear language matters more than sounding formal."></div>
+      <div data-topic="visual" data-eyebrow="CHOOSING VISUALS" data-heading="Every visual should do a job."
+        data-body="Concept art builds belief. Diagrams clarify relationships. Screens and flows prove the idea can work. If a visual does not help a decision, leave it out."></div>
+    </div>
+
+    <!-- guide content -->
+    <template id="tpl-priorities">
+      <div data-headline="Make the vision easy to act on."
+        data-intro="Write for people who already know the project. Rank decisions, name trade-offs, and use direct language.">
+        <ol class="steps-src">
+          <li><h3>Define the decision</h3><p>Name the decision this document must help the team make and who owns the final call.</p><blockquote>Decision: lock the vertical-slice focus by Friday. Owner: Creative Director.</blockquote></li>
+          <li><h3>Write the north star</h3><p>State the intended experience in one decisive sentence that can filter later choices.</p><blockquote>We will build tension through player choice, not cinematic spectacle.</blockquote></li>
+          <li><h3>Gather constraints</h3><p>Record the fixed limits: time, people, technology, budget, audience, and commitments.</p><blockquote>Six-person team, four-month slice, PC first, one replayable location.</blockquote></li>
+          <li><h3>Rank the priorities</h3><p>List three to five non-negotiables. Give each a rationale, proof signal, and trade-off.</p><blockquote>1. Readable stealth systems 2. Reactive spaces 3. A focused eight-hour scope</blockquote></li>
+          <li><h3>Draw the boundaries</h3><p>Separate what is in now, possible next, and explicitly not in this version.</p><blockquote>Not in scope: open-world traversal, competitive multiplayer, or photorealism.</blockquote></li>
+          <li><h3>Test and approve</h3><p>Run real choices through the ranking, resolve conflicts, assign owners, and record approval.</p><blockquote>If a feature adds spectacle but weakens readable stealth, readable stealth wins.</blockquote></li>
+        </ol>
+        <ol class="tree-src">
+          <li><h4>Document control</h4><p>Make the status and authority of the document unmistakable.</p></li>
+          <li><h4>Decision summary</h4><p>Tell the team why this document exists before giving background.</p></li>
+          <li><h4>North star</h4><p>Create a single filter for every design and production choice.</p></li>
+          <li><h4>Ranked priorities</h4><p>Show what wins when time, quality, or scope conflict.</p></li>
+          <li><h4>Scope boundaries</h4><p>Prevent assumptions from quietly becoming commitments.</p></li>
+          <li><h4>Risks and open questions</h4><p>Expose what could invalidate the ranking and when it will be answered.</p></li>
+          <li><h4>Approval and change log</h4><p>Keep the priorities alive without letting them change invisibly.</p></li>
+        </ol>
+        <ul class="checks-src">
+          <li>The exact decision, decision owner, and deadline appear on page one.</li>
+          <li>The north star describes a player or user experience, not a feature list.</li>
+          <li>Priorities are truly ranked; two items cannot both be labeled most important.</li>
+          <li>Every priority includes a rationale, observable success signal, and trade-off.</li>
+          <li>Time, team, budget, platform, and technical constraints are documented.</li>
+          <li>Now, next, and not-in-scope work are separated explicitly.</li>
+          <li>A real conflict has been tested against the ranking to prove it is usable.</li>
+          <li>Risks and open questions each have an owner and resolution date.</li>
+          <li>Approvers have confirmed that this version guides current work.</li>
+          <li>The version, status, review date, and changes since the last draft are visible.</li>
+        </ul>
+      </div>
+    </template>
+
+    <template id="tpl-pitch">
+      <div data-headline="Turn possibility into confidence."
+        data-intro="Your reader controls resources. Lead with the promise, prove you can deliver, and make the opportunity concrete.">
+        <ol class="steps-src">
+          <li><h3>Research the reader</h3><p>Learn the reader's portfolio, mandate, risk tolerance, and the decision they can make.</p><blockquote>Reader funds premium co-op games at vertical slice; they need proof of retention and scope.</blockquote></li>
+          <li><h3>Write the one-line promise</h3><p>Name the audience, experience, and unique difference.</p><blockquote>A cooperative mystery where every player remembers a different version of the crime.</blockquote></li>
+          <li><h3>Frame why now</h3><p>Connect the idea to a real audience need or market opening.</p><blockquote>Social deduction is familiar; persistent shared memory gives it a fresh emotional hook.</blockquote></li>
+          <li><h3>Show the experience</h3><p>Use a short player journey, core loop, and specific visual moments to make the idea concrete.</p><blockquote>Investigate alone → compare memories → accuse together → live with the wrong answer.</blockquote></li>
+          <li><h3>Reduce the risk</h3><p>Show relevant work, prototype evidence, scope, team, budget logic, and a believable next milestone.</p><blockquote>A 12-minute playable validates the core loop. Six people can reach vertical slice in four months.</blockquote></li>
+          <li><h3>Make the ask</h3><p>State exactly what you need, what it unlocks, the milestone it buys, and the next action.</p><blockquote>We are seeking $450K to deliver a 30-minute vertical slice in six months.</blockquote></li>
+        </ol>
+        <ol class="tree-src">
+          <li><h4>Cover and hook</h4><p>Create recognition and communicate the promise in under ten seconds.</p></li>
+          <li><h4>Executive snapshot</h4><p>Give a skimmable picture of product, audience, status, and ask.</p></li>
+          <li><h4>Audience problem and opportunity</h4><p>Prove there is a specific reader need, not just a creative preference.</p></li>
+          <li><h4>Experience and core loop</h4><p>Let the reader imagine what players repeatedly do and feel.</p></li>
+          <li><h4>Differentiation</h4><p>Show the category, comparable successes, and the defensible difference.</p></li>
+          <li><h4>Proof</h4><p>Replace promises with evidence that the concept and team can deliver.</p></li>
+          <li><h4>Production plan</h4><p>Connect ambition to a credible scope, schedule, team, and budget.</p></li>
+          <li><h4>The ask and close</h4><p>Make the desired decision easy to understand and act on.</p></li>
+          <li><h4>Appendix</h4><p>Keep proof available without slowing the main story.</p></li>
+        </ol>
+        <ul class="checks-src">
+          <li>The title and one-line promise are understandable without spoken explanation.</li>
+          <li>The first two pages identify product, audience, platform, status, and ask.</li>
+          <li>The pitch is tailored to the reader's mandate, portfolio, and decision criteria.</li>
+          <li>Audience and market claims use named, current, and credible sources.</li>
+          <li>The core loop shows what players repeatedly do, not only the world or story.</li>
+          <li>Comparables clarify both category familiarity and meaningful differentiation.</li>
+          <li>Prototype, playtest, traction, or team evidence supports the biggest promises.</li>
+          <li>Scope, schedule, team capacity, budget, and dependencies agree with one another.</li>
+          <li>Risks are acknowledged with mitigation instead of hidden behind confidence.</li>
+          <li>The ask names the amount or support, use, milestone, timing, and next action.</li>
+          <li>Every visual has a purpose, caption, and source or ownership credit.</li>
+          <li>The appendix contains detail that may be questioned during review.</li>
+        </ul>
+      </div>
+    </template>
+
+    <template id="tpl-specification">
+      <div data-headline="Remove ambiguity for the builders."
+        data-intro="Pair precise language with diagrams, states, dependencies, and acceptance criteria. Useful beats impressive.">
+        <ol class="steps-src">
+          <li><h3>Define intent and owner</h3><p>Explain what the feature enables and why it exists.</p><blockquote>The clue board lets players compare conflicting testimony without leaving the investigation.</blockquote></li>
+          <li><h3>Set scope and vocabulary</h3><p>Define users, terms, dependencies, assumptions, and what this specification does not cover.</p><blockquote>Covers clue placement and inference only; clue discovery is specified separately.</blockquote></li>
+          <li><h3>Map the happy path</h3><p>Map inputs, outputs, branches, dependencies, and failure states.</p><blockquote>Place clue → detect connection → preview inference → confirm or revise.</blockquote></li>
+          <li><h3>Add states and exceptions</h3><p>Document empty, loading, success, failure, offline, permission, and recovery behavior.</p><blockquote>If connection data is missing, preserve placement and show "Inference unavailable."</blockquote></li>
+          <li><h3>Specify behavior and data</h3><p>For every interaction, define trigger, rule, response, persistence, and analytics event.</p><blockquote>On connect: validate clue IDs, save edge, animate link, log clue_connection_created.</blockquote></li>
+          <li><h3>Define done</h3><p>Write measurable acceptance criteria for implementation and testing.</p><blockquote>Players can add, move, connect, and remove any discovered clue using mouse or controller.</blockquote></li>
+        </ol>
+        <ol class="tree-src">
+          <li><h4>Document control</h4><p>Identify ownership, implementation status, and the authoritative version.</p></li>
+          <li><h4>Intent and success</h4><p>Explain the user problem, design goal, and measurable outcome.</p></li>
+          <li><h4>Scope and definitions</h4><p>Create shared boundaries and remove vocabulary ambiguity.</p></li>
+          <li><h4>Requirements</h4><p>Separate required behavior from preferences and future ideas.</p></li>
+          <li><h4>End-to-end system flow</h4><p>Trace every entry, decision, state transition, and exit.</p></li>
+          <li><h4>Interaction and state detail</h4><p>Define what the user sees and what the system does at each step.</p></li>
+          <li><h4>Data and interfaces</h4><p>Specify information shape, ownership, validation, and connected systems.</p></li>
+          <li><h4>Edge cases and risks</h4><p>Make uncommon, interrupted, and conflicting conditions buildable.</p></li>
+          <li><h4>Acceptance and test plan</h4><p>Turn "done" into observable, repeatable evidence.</p></li>
+          <li><h4>Release and revision</h4><p>Plan instrumentation, rollout, fallback, and future changes.</p></li>
+        </ol>
+        <ul class="checks-src">
+          <li>The owner, reviewers, implementation status, and authoritative version are visible.</li>
+          <li>The problem, user story, intended outcome, and measurable success criteria agree.</li>
+          <li>In-scope and out-of-scope behavior are explicit.</li>
+          <li>Terms, assumptions, constraints, and dependencies are defined or linked.</li>
+          <li>Every requirement has a stable ID, priority, rationale, and testable wording.</li>
+          <li>The system flow includes entry, happy path, branches, failures, recovery, and exit.</li>
+          <li>Inputs, system rules, UI feedback, persistence, and analytics are defined for each action.</li>
+          <li>Empty, loading, error, offline, permission, and interrupted states are covered.</li>
+          <li>Data ownership, validation, APIs, events, privacy, and retention are documented.</li>
+          <li>Keyboard, controller, screen-reader, contrast, and reduced-motion behavior are addressed.</li>
+          <li>Acceptance criteria use observable Given/When/Then or equivalent conditions.</li>
+          <li>Test cases cover nominal, boundary, concurrency, performance, and destructive scenarios.</li>
+          <li>Rollout, feature flag, monitoring, rollback, and migration behavior are specified.</li>
+          <li>Open questions and risks each have an owner, due date, and blocking status.</li>
+        </ul>
+      </div>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+
+  <footer>Kaylah Allison Ball | UWP012 - Writing for Rhetoric, Genre Guide - Fall 2026</footer>
+</html>
